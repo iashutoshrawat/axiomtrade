@@ -1,6 +1,0 @@
-Metadata-Version: 2.4
-Name: axiomtrade
-Version: 0.1.0
-Summary: Phased trading system redesign around IBKR
-Requires-Python: >=3.11
-Requires-Dist: ib-async>=2.1.0
