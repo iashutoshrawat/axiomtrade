@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "axiomtrade"
+version = "0.1.0"
+description = "Phased trading system redesign around IBKR"
+requires-python = ">=3.11"
+dependencies = [
+    "ib-async>=2.1.0",
+]
+
+[project.scripts]
+broker-state = "axiomtrade.cli.main:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[dependency-groups]
+dev = []
